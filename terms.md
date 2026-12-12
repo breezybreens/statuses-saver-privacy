@@ -65,3 +65,5 @@ These terms are governed by the laws of Kenya, and disputes go to the courts of 
 ## Contact
 
 Questions about these terms: Breens Mbaka, **mbakabreens@gmail.com**
+
+[← Back to the Statuses Saver website](https://breezybreens.github.io/statuses-saver/)
