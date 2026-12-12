@@ -85,3 +85,5 @@ If this policy changes, we'll update it on this page and change the effective da
 ## Contact
 
 Questions about this policy: **mbakabreens@gmail.com**
+
+See also the [Statuses Saver terms of use](https://breezybreens.github.io/statuses-saver-privacy/terms).
